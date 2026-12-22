@@ -1,0 +1,5 @@
+Weights (cost/speed/carbon),Nagpur,Hyderabad,Kolkata,Winner
+Cost-led (50/25/25),0.598,0.5,0.5,Nagpur
+Balanced (34/33/33),0.607,0.667,0.333,Hyderabad
+Board priorities (30/35/35),0.609,0.7,0.3,Hyderabad
+Green-led (25/25/50),0.622,0.75,0.25,Hyderabad

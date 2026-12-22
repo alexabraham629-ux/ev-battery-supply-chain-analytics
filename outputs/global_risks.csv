@@ -1,0 +1,9 @@
+id,risk,likelihood,impact,score
+R1,Single-route cell supply (Shanghai),4,5,20
+R2,Rupee depreciation on unhedged imports,4,4,16
+R3,Chinese graphite export licensing,3,5,15
+R4,Counterfeit cells in aftermarket,3,4,12
+R5,EU battery-passport non-compliance,3,4,12
+R6,Casing quality / test bottleneck,4,3,12
+R7,Cyber attack on ERP / supplier portals,2,4,8
+R8,Cargo theft or damage in transit,2,3,6

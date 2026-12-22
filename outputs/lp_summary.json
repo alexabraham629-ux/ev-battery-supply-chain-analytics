@@ -1,0 +1,26 @@
+{
+ "base_cost": 4040000.0,
+ "red_cost": 4380000.0,
+ "naive_cost": 4125000,
+ "base_duals": {
+  "cap_Pune": 0.0,
+  "cap_Chennai": -170.0,
+  "dem_North": 420.0,
+  "dem_South": 320.0,
+  "dem_East": 560.0
+ },
+ "base_slack": {
+  "cap_Pune": 2000.0,
+  "cap_Chennai": -0.0,
+  "dem_North": -0.0,
+  "dem_South": -0.0,
+  "dem_East": -0.0
+ },
+ "red_duals": {
+  "cap_Pune": 0.0,
+  "cap_Chennai": -170.0,
+  "dem_North": 420.0,
+  "dem_South": 320.0,
+  "dem_East": 560.0
+ }
+}

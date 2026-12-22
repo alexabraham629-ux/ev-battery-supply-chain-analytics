@@ -1,0 +1,32 @@
+{
+ "nn_km": 530.1469999999999,
+ "opt2_km": 513.64,
+ "exact_km": 513.64,
+ "nn": [
+  "Delhi WH",
+  "Gurugram",
+  "Faridabad",
+  "Noida",
+  "Ghaziabad",
+  "Meerut",
+  "Sonipat",
+  "Panipat",
+  "Rohtak",
+  "Rewari",
+  "Delhi WH"
+ ],
+ "opt2": [
+  "Delhi WH",
+  "Faridabad",
+  "Noida",
+  "Ghaziabad",
+  "Meerut",
+  "Sonipat",
+  "Panipat",
+  "Rohtak",
+  "Rewari",
+  "Gurugram",
+  "Delhi WH"
+ ],
+ "spoke_km": 1067.2764
+}

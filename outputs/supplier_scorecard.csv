@@ -1,0 +1,5 @@
+Supplier,Country,Share,Cost index,OTIF,Lead time,Geo risk,Score
+K,South Korea,0.25,115,0.96,21,2,3.68
+C1,China,0.4,100,0.73,28,5,2.16
+C2,China,0.25,98,0.85,30,5,2.93
+I,India,0.1,125,0.9,7,1,3.43
