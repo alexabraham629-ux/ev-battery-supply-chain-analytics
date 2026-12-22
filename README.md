@@ -40,11 +40,23 @@ The LP covers one month and ignores seasonality. The dealer stops are illustrati
 ## Repository structure
 
 ```
-├── reports/
-│   ├── report.pdf    # Full report (20 pages)
-│   └── slides.pdf    # 15-slide deck for the CEO
-└── images/           # Charts from the report
+├── NovaCharge_Analysis.ipynb   # Full analysis, step by step, with outputs
+├── nova_analysis.py            # The same analysis as one script
+├── lp_shipments.py             # Short standalone version of the shipment LP
+├── data/                       # Cached road distances for the dealer stops
+├── outputs/                    # Result tables
+├── reports/                    # Full report (20 pages) and 15-slide deck for the CEO
+└── images/                     # Charts from the report
 ```
+
+## How to run
+
+```
+pip install -r requirements.txt
+python nova_analysis.py
+```
+
+Run from the repository root. A clean re-run reproduces the results above. Assumptions are marked `[A]` in the code. PuLP is pinned to 2.9.0.
 
 ## Tech stack
 
